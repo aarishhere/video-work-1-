@@ -1,0 +1,27 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    color: crimson;
+    background-image: url(oill.jpg);
+}
+.root{
+    text-align: center;
+    color: #333;
+    background-color: red;
+    border: 5px solid black;
+    padding: 5px;
+    width: 1000px;
+    font-size: x-large;
+    border-radius: 10px;
+}
+*{
+    box-sizing: border-box;
+}
+.ero{
+    border: 5px solid black;
+    border-radius: 10px;
+    padding: 5px;
+    width: 1000px;
+}
